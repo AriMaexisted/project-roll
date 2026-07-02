@@ -1,36 +1,37 @@
 class_name Card extends Node2D
 
-signal pressed()
+#-----------------------------ID Handling
 
-@export var cardId:String = "Blank"
-@export var cardLocation:String = "Hand"
-@export var cardInd:int = 0
+@export var id = "blank"
+var defs = CardDefs.d
 
-## Assign the card a string (Key from definitions)
-func cardAssign(key:String):
-	cardId = key
-	$Sprite2D.texture = CardDefs.d[key]["image"]
-
-##Returns the id key string
-func getCardId() -> String:
-	return cardId
-
-func locationAssign(loco: String, ind: int):
-	cardLocation = loco
-	cardInd = ind
+func setId(cardID:String):
+	id = cardID
 	
-func getLocation() -> Array:
-	return [cardLocation, cardInd]
+#-----------------------------Dragging controls
 
-func _on_button_pressed() -> void:
-	pressed.emit()
+var mouseInside = false
+var heldDown = false
 
-func select(selection: bool):
-	if selection:
-		$ColorRect.color = Color(1.0, 1.0, 0.0, 0.478)
-	else:
-		$ColorRect.color = Color(0,0,0,0)
-		
-func randCard():
-	while(getCardId() == "Blank"):
-		cardAssign(CardDefs.d.keys().pick_random())
+func _on_control_mouse_entered() -> void:
+	if( !Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) ):
+		mouseInside = true
+
+func _on_control_mouse_exited() -> void:
+	mouseInside = false
+
+
+
+func _process(delta: float) -> void:
+	#----------------------DC
+	if ( Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) && mouseInside || heldDown):
+		position = get_global_mouse_position() - Vector2(62.5,60)
+		heldDown = true
+	if( !Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) ):
+		heldDown = false
+	if($DEBUG != null):
+		$DEBUG.text = "mouseInside: %s\nheldDown: %s" % [mouseInside, heldDown]
+	
+	#----------------------IDH
+	if($Sprite2D != null):
+		$Sprite2D.texture = defs.get(id).get("image")
