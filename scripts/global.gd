@@ -17,3 +17,8 @@ var cardAreas: Dictionary = {
 }
 
 @export var selectedCard:Card
+
+#var playerTag = {
+	#"Fire" : false
+	#"Water"
+#}

@@ -2,7 +2,7 @@ extends Node
 
 var d = {
 	"Blank":{
-		"image": PlaceholderTexture2D.new(), 
+		"image": PlaceholderTexture2D.new(),
 		"func": func(x: float, foo: bool) -> float:
 	return x
 	},

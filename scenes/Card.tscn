@@ -38,7 +38,7 @@ texture = SubResource("PlaceholderTexture2D_yiag5")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1506192307]
 offset_right = 125.0
 offset_bottom = 180.0
-color = Color(1, 1, 1, 0)
+color = Color(1, 0, 1, 1)
 
 [node name="Button" type="Button" parent="." unique_id=171274409]
 offset_right = 125.0

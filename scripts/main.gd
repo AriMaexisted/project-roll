@@ -22,11 +22,6 @@ var vals = [0,0]
 # Stage C: The points calculated the power advantages made
 # Loop
 
-#func _process(delta: float) -> void:
-	##Input actions
-	#if Input.is_action_just_pressed("space"):
-		#await diceScene.roll()
-		#
 func _ready() -> void:
 	diceScene.addDice(0)
 	diceScene.addDice(1)
