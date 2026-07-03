@@ -26,11 +26,12 @@ func _process(delta: float) -> void:
 		diceScene.roll()
 		
 	#Check if user can draw
-	if(Global.cardAreas.get("Hand").size() == 3):
+	if !Global.cardAreas.get("Hand").has(null):
 		$Draw.disabled = true
+	else:
+		$Draw.disabled = false
 
 func _on_control_done_rolling() -> void:
-	
 	#TODO Delete
 	var red = 0
 	var blue = 0
@@ -47,8 +48,7 @@ func _on_draw_pressed() -> void:
 	card.setId(CardDefs.randID())
 	add_child(card)
 	card.z_index = 1
-	
-	
-	card.position = Vector2(593 + (145 * Global.cardAreas.get("Hand").size() ), 700)
-	Global.cardAreas.get("Hand").append(card)
+	var setIndex = Global.cardAreas.get("Hand").find(null)
+	Global.cardAreas.get("Hand").set( setIndex, card )
+	card.position = Global.cardLocations.get("Hand")[setIndex]
 	

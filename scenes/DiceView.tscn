@@ -27,7 +27,9 @@ script = ExtResource("1_e457s")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1619383863]
 transform = Transform3D(-4.371139e-08, 0.99999994, 4.3711385e-08, 0, -4.3711385e-08, 0.99999994, 1, 4.3711385e-08, 1.9106853e-15, 0, 4, 0)
+projection = 1
 current = true
+size = 5.0
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1846153823]
 environment = SubResource("Environment_145fb")
