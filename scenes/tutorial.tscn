@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bbrp8odg7df7k"]
 
 [ext_resource type="Script" uid="uid://xc7qnckubcgn" path="res://scenes/tutorial.gd" id="1_c13y7"]
-[ext_resource type="Texture2D" uid="uid://bon7cy7ioewtu" path="res://assets/Tut1.png" id="2_8ho6b"]
+[ext_resource type="Texture2D" uid="uid://bon7cy7ioewtu" path="res://assets/tuts/Tut1.png" id="2_8ho6b"]
 
 [node name="Tutorial" type="Control" unique_id=1190640122]
 layout_mode = 3

@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://f3kvfi2r5ur5"]
 
 [ext_resource type="Script" uid="uid://bukl3ewktqvp7" path="res://scripts/dice.gd" id="1_3wfrs"]
-[ext_resource type="Texture2D" uid="uid://bpbixbkrw05bd" path="res://assets/ONE.png" id="2_1mws5"]
-[ext_resource type="Texture2D" uid="uid://cb3fhhwe5covl" path="res://assets/TWO.png" id="3_kck76"]
-[ext_resource type="Texture2D" uid="uid://dftk5fteu1ld7" path="res://assets/THE.png" id="4_kck76"]
-[ext_resource type="Texture2D" uid="uid://dblvn2rtf6i13" path="res://assets/FOR.png" id="5_3wfrs"]
-[ext_resource type="Texture2D" uid="uid://cqm5d6n8wqw2h" path="res://assets/FIV.png" id="6_onnry"]
-[ext_resource type="Texture2D" uid="uid://bfl5re4rxiawx" path="res://assets/SIX.png" id="7_f4tif"]
+[ext_resource type="Texture2D" uid="uid://bpbixbkrw05bd" path="res://assets/dice/ONE.png" id="2_1mws5"]
+[ext_resource type="Texture2D" uid="uid://cb3fhhwe5covl" path="res://assets/dice/TWO.png" id="3_kck76"]
+[ext_resource type="Texture2D" uid="uid://dftk5fteu1ld7" path="res://assets/dice/THE.png" id="4_kck76"]
+[ext_resource type="Texture2D" uid="uid://dblvn2rtf6i13" path="res://assets/dice/FOR.png" id="5_3wfrs"]
+[ext_resource type="Texture2D" uid="uid://cqm5d6n8wqw2h" path="res://assets/dice/FIV.png" id="6_onnry"]
+[ext_resource type="Texture2D" uid="uid://bfl5re4rxiawx" path="res://assets/dice/SIX.png" id="7_f4tif"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_5ssb4"]
 

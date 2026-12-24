@@ -16,7 +16,6 @@ func roll():
 		var impulse_force = Vector3(4*randf()-0.5, 4*randf(), 4*randf()-0.5)
 		var relative_position = Vector3(4*randf()-0.5, 4*randf()-0.5, 4*randf()-0.5)
 		die.apply_impulse(impulse_force, relative_position)
-		
 	var allSleeping = false
 	while !allSleeping:
 		await get_tree().physics_frame
@@ -38,6 +37,8 @@ func addDice(team):
 	newDice.setTeamId(team)
 	add_child(newDice)
 	dice.append(newDice)
+	Global.cardAreas["Dice%d"%Global.cardAreas.size()] = [null, null, null, null, null, null] as Array[Card]
+	Global.cardLocations["Dice%d"%Global.cardLocations.size()] = [Vector2(1310,300),Vector2(1455,300),Vector2(1310,500),Vector2(1455,500),Vector2(1310,700),Vector2(1455,700)]
 
 func getVal(ind) -> float:
 	return dice[ind].getVal()

@@ -3,11 +3,11 @@ extends Control
 var page = 1
 
 var pages = [
-	load("res://assets/Tut1.png"),
-	load("res://assets/Tut2.png"),
-	load("res://assets/Tut3.png"),
-	load("res://assets/Tut4.png"),
-	load("res://assets/Tut5.png"),
+	load("res://assets/tuts/Tut1.png"),
+	load("res://assets/tuts/Tut2.png"),
+	load("res://assets/tuts/Tut3.png"),
+	load("res://assets/tuts/Tut4.png"),
+	load("res://assets/tuts/Tut5.png"),
 ]
 
 

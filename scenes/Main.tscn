@@ -62,6 +62,12 @@ offset_top = 280.0
 offset_right = 1600.0
 offset_bottom = 900.0
 
+[node name="Submit" type="Button" parent="." unique_id=283030063]
+offset_left = 167.0
+offset_top = 691.0
+offset_right = 267.0
+offset_bottom = 741.0
+
 [connection signal="pressed" from="Stage/Restart" to="." method="_on_restart_pressed"]
 [connection signal="doneRolling" from="SubViewportContainer/SubViewport/Control" to="." method="_on_control_done_rolling"]
 [connection signal="pressed" from="Draw" to="." method="_on_draw_pressed"]

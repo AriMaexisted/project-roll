@@ -8,6 +8,9 @@ var defs = CardDefs.d
 func setId(cardID:String):
 	id = cardID
 	
+func getId() -> String:
+	return id
+	
 #-----------------------------Dragging controls
 
 var mouseInside = false
@@ -58,12 +61,12 @@ func _process(delta: float) -> void:
 	if( !Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT) && heldDown ):
 		heldDown = false
 		var loco = mouseLocation()
-		if(loco=="Null"):
+		print(loco.split("|")[0])
+		if(loco=="Null" || Global.cardAreas.get(loco.split("|")[0])[loco.split("|")[1].to_int()] != null):
 			var impKey = myLocation().split("|")[0]
 			var impInd = myLocation().split("|")[1].to_int()
 			position = Global.cardLocations.get(impKey)[impInd]
 		else:
-			print(loco)
 			var impKey = loco.split("|")[0]
 			var impInd = loco.split("|")[1].to_int()
 			position = Global.cardLocations.get(impKey)[impInd]

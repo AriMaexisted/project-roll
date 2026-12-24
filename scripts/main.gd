@@ -40,6 +40,9 @@ func _on_control_done_rolling() -> void:
 			blue += dice.getVal()
 		else:
 			red += dice.getVal()
+	
+	print(Global.cardAreas.get("Dice")[blue].getId())
+	blue = CardDefs.d.get(Global.cardAreas.get("Dice")[blue].getId() ).get("func").call(blue+1)
 	$DEBUG.text = "Red %d\nBlu %d" % [red, blue]
 	
 
